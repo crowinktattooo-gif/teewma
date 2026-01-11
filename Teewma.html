@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>teewma | Agência de Marketing</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        /* RESET */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        /* ROLAGEM SUAVE */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #0f0f0f;
+            color: #fff;
+            line-height: 1.6;
+        }
+
+        /* HEADER */
+        header {
+            padding: 20px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #0f0f0f;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #1a1a1a;
+        }
+
+        header h1 {
+            color: #00ff88;
+            font-size: 42px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        nav a {
+            color: #fff;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #00ff88;
+        }
+
+        /* CORRIGE HEADER FIXO NAS ÂNCORAS */
+        section {
+            padding: 100px 10%;
+            scroll-margin-top: 120px;
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero span {
+            color: #00ff88;
+        }
+
+        .hero p {
+            max-width: 600px;
+            margin: 0 auto 30px;
+            color: #ccc;
+        }
+
+        .btn {
+            background: #00ff88;
+            color: #000;
+            padding: 15px 35px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            background: #00cc6e;
+        }
+
+        /* CARDS */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: #1a1a1a;
+            padding: 30px;
+            border-radius: 20px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card h3 {
+            color: #00ff88;
+            margin-bottom: 15px;
+        }
+
+        /* PORTFÓLIO */
+        .portfolio img {
+            width: 100%;
+            border-radius: 15px;
+        }
+
+        /* CTA / CONTATO */
+        .cta {
+            text-align: center;
+            background: linear-gradient(135deg, #00ff88, #00cc6e);
+            color: #000;
+            border-radius: 30px;
+            padding: 80px 30px;
+        }
+
+        .cta h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #000;
+            padding: 30px;
+            text-align: center;
+            color: #aaa;
+        }
+
+        /* RESPONSIVO */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            nav {
+                display: flex;
+                gap: 15px;
+            }
+
+            .hero h2 {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>teewma</h1>
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#contato">Contato</a>
+    </nav>
+</header>
+
+<section class="hero" id="inicio">
+    <div>
+        <h2>Impulsione sua marca com <span>Marketing Digital</span></h2>
+        <p>
+            Estratégias inteligentes, criativas e focadas em resultados reais para o seu negócio crescer.
+        </p>
+        <a href="#contato" class="btn">Quero Crescer</a>
+    </div>
+</section>
+
+<section id="servicos">
+    <h2>🚀 Serviços</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Gestão de Tráfego</h3>
+            <p>Anúncios no Google, Facebook e Instagram focados em conversão.</p>
+        </div>
+        <div class="card">
+            <h3>Social Media</h3>
+            <p>Conteúdo estratégico para fortalecer sua marca nas redes sociais.</p>
+        </div>
+        <div class="card">
+            <h3>Sites & Landing Pages</h3>
+            <p>Sites rápidos, modernos e pensados para vender.</p>
+        </div>
+    </div>
+</section>
+
+<section id="sobre">
+    <h2>👋 Sobre a teewma</h2>
+    <p>
+        Somos uma agência focada em performance, design e estratégia.
+        Nosso objetivo é transformar marcas em referências no digital.
+    </p>
+</section>
+
+<section id="portfolio" class="portfolio">
+    <h2>📊 Portfólio</h2>
+    <div class="cards">
+        <div class="card">
+            <img src="https://via.placeholder.com/400x250" alt="Projeto 1">
+        </div>
+        <div class="card">
+            <img src="https://via.placeholder.com/400x250" alt="Projeto 2">
+        </div>
+        <div class="card">
+            <img src="https://via.placeholder.com/400x250" alt="Projeto 3">
+        </div>
+    </div>
+</section>
+
+<section id="contato" class="cta">
+    <h2>Vamos escalar seu negócio?</h2>
+    <p>Fale com um especialista agora mesmo.</p>
+    <br>
+    <a href="https://wa.me/5515997370981" class="btn">
+        Falar no WhatsApp
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 - teewma. Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
